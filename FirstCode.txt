@@ -1,2 +1,3 @@
 Hello world!!
-
+take input from user
+thats my file
